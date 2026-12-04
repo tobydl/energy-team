@@ -1,0 +1,12 @@
+# virtual environment
+.venv/
+
+# files Python and Jupyter make
+__pycache__/
+.ipynb_checkpoints/
+
+# generated output
+output/
+
+# secrets: never commit them
+.env
