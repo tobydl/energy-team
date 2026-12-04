@@ -2,6 +2,7 @@
 
 | GitHub username | Name | Favourite Python package |
 |---|---|---|
-| tobydl | Toby (teacher) | pandas |
+| tobydl | Toby (teacher) | numpy |
+
 
 
